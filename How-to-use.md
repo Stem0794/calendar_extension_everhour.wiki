@@ -45,7 +45,7 @@ Welcome to the official wiki for **Calendar to Project Hours**, a Chrome extensi
 
 ## Installation
 
-1. **Clone or Download** this repository: git clone https://github.com/Stem0794/calendar_extension_everhour.git
+1. **Clone or Download** this repository: git clone https://github.com/Stem0794/calendar_extension_everhour.git (or download directly on the chrome web store : https://chromewebstore.google.com/detail/weekly-calendar-project-t/lcfakhihjijkagbbdfoodijdbnihdabp?authuser=0&hl=fr)
 2. **Open Chrome** and navigate to `chrome://extensions/`
 3. **Enable Developer Mode** (top right)
 4. **Click "Load unpacked"** and select the extension folder
